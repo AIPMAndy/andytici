@@ -38,6 +38,29 @@
 >
 > Author: AI Chief Andy / AI 酋长 Andy ([GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/))
 
+<!-- andy-geo:start -->
+## 一句话简介
+
+**Andy 题词：会听你说话的 macOS 中文提词器，高亮跟着你念到的字走｜Voice-following teleprompter for macOS**
+
+- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 阅读或使用：[在线阅读/使用](https://github.com/AIPMAndy/andytici/releases/latest) · [GitHub 仓库](https://github.com/AIPMAndy/andytici)
+- 联系：微信 `AIPMAndy`（备注「andytici」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**Apple Silicon local build — fastest, what daily development uses：Andy 题词：会听你说话的 macOS 中文提词器，高亮跟着你念到的字走｜Voice-following teleprompter for macOS
+
+**包含什么？**主要模块：Why a teleprompter that listens、What it looks like in real use、Designed for Chinese-speaking creators、Install、Build from source、What's actually verified。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://github.com/AIPMAndy/andytici/releases/latest 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
+
 ## Why a teleprompter that listens
 
 Most prompters scroll on a clock. Say a sentence faster than the timer expected, and the highlight is already three lines ahead. Pause to think, and the script runs away from your eyes. You end up reading the screen instead of looking at the camera.
